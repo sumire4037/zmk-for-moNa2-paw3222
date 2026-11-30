@@ -108,7 +108,7 @@
 &kp LCTRL       &kp LALT        &kp LEFT_GUI  &kp TAB           &lt 1 SPACE  &lt 2 SPACE      &kp SPACE      &lt 2 BACKSPACE                                                   &kp RCTRL
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+            sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOL_UP>;
             display-name = "BASE";
         };
 
