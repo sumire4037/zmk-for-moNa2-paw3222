@@ -16,7 +16,7 @@ layers:
   - {t: D, h: DELETE}
   - F
   - G
-  - PAGE UP
+  - {t: H, h: PAGE UP}
   - H
   - J
   - K
@@ -28,7 +28,7 @@ layers:
   - V
   - B
   - BT
-  - PAGE DOWN
+  - {t: N, h: PAGE DOWN}
   - N
   - M
   - ','
@@ -40,8 +40,8 @@ layers:
   - MOUSE
   - SYM
   - NUM
-  - {t: BACKSPACE, h: DELETE}
   - SPACE
+  - {t: BACKSPACE, h: DEL}
   - RIGHT SHIFT
   NUM:
   - Sft+2
