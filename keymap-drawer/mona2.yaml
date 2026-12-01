@@ -11,10 +11,10 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: LEFT GUI}
-  - {t: S, h: LEFT ALT}
-  - {t: D, h: LCTRL}
-  - {t: F, h: LEFT SHIFT}
+  - A
+  - S
+  - {t: D, h: DELETE}
+  - F
   - G
   - PAGE UP
   - H
@@ -40,11 +40,11 @@ layers:
   - MOUSE
   - SYM
   - NUM
+  - {t: BACKSPACE, h: DELETE}
   - SPACE
-  - {t: BACKSPACE, h: DEL}
   - RIGHT SHIFT
   NUM:
-  - {t: ▽, type: trans}
+  - Sft+2
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -54,7 +54,7 @@ layers:
   - '['
   - ']'
   - '-'
-  - {t: ▽, type: trans}
+  - Sft+5
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -64,7 +64,7 @@ layers:
   - '}'
   - '*'
   - '&'
-  - '1'
+  - Sft+1
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -72,11 +72,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Ctl+?
+  - ':'
+  - ;
+  - '#'
+  - Sft+-
+  - Sft+?
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -87,11 +87,11 @@ layers:
   - {t: ▽, type: trans}
   - '~'
   SYM:
+  - F6
+  - LEFT GUI
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - $
+  - INT YEN
   - '7'
   - '8'
   - '9'
@@ -130,7 +130,7 @@ layers:
   - {t: ▽, type: trans}
   - /
   MOUSE:
-  - {t: ▽, type: trans}
+  - F6
   - LEFT GUI
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -200,7 +200,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
+  - {t: SCROLL, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -220,7 +220,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: BASE, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
