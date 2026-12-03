@@ -13,7 +13,7 @@ layers:
   - P
   - A
   - S
-  - {t: D, h: DELETE}
+  - D
   - F
   - G
   - {t: H, h: PAGE UP}
@@ -142,7 +142,7 @@ layers:
   - '&mkp MB2'
   - TAB
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - DEL
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
