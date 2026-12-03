@@ -41,24 +41,24 @@ layers:
   - SYM
   - NUM
   - SPACE
-  - {t: BACKSPACE, h: DEL}
+  - BACKSPACE
   - RIGHT SHIFT
   NUM:
+  - Sft+1
   - Sft+2
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Sft+3
+  - Sft+4
+  - Sft+5
   - (
   - )
   - '['
   - ']'
   - '-'
-  - Sft+5
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Sft+6
+  - Sft+7
+  - Sft+8
+  - Sft+9
+  - Sft+F10
   - {t: ▽, type: trans}
   - '{'
   - '}'
@@ -69,8 +69,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Sft+2
+  - '5'
   - {t: ▽, type: trans}
   - ':'
   - ;
@@ -83,7 +83,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
+  - Sft+F11
   - {t: ▽, type: trans}
   - '~'
   SYM:
