@@ -83,7 +83,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - Sft+F11
+  - F11
   - {t: ▽, type: trans}
   - '~'
   SYM:
