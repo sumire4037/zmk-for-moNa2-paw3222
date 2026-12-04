@@ -16,7 +16,7 @@ layers:
   - D
   - F
   - G
-  - {t: H, h: PAGE UP}
+  - {t: PAGE UP, h: PG DN}
   - H
   - J
   - K
@@ -28,7 +28,7 @@ layers:
   - V
   - B
   - BT
-  - {t: N, h: PAGE DOWN}
+  - {t: N, h: LGUI}
   - N
   - M
   - ','
@@ -123,7 +123,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -134,7 +134,7 @@ layers:
   - LEFT GUI
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&mkp MB1'
@@ -198,7 +198,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Alt+Ctl+DEL
   - {type: held}
   - {t: SCROLL, h: toggle}
   - {t: ▽, type: trans}
