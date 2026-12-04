@@ -97,7 +97,7 @@ layers:
   - '9'
   - '0'
   - +
-  - CAPS
+  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -134,7 +134,7 @@ layers:
   - LEFT GUI
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ''
+  - Ctl+Alt+DEL
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&mkp MB1'
