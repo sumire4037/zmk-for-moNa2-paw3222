@@ -16,7 +16,7 @@ layers:
   - D
   - F
   - G
-  - {t: PAGE UP, h: PG DN}
+  - {t: H, h: PAGE UP}
   - H
   - J
   - K
@@ -28,7 +28,7 @@ layers:
   - V
   - B
   - BT
-  - {t: N, h: LGUI}
+  - {t: N, h: PAGE DOWN}
   - N
   - M
   - ','
