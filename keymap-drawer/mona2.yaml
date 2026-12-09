@@ -44,7 +44,7 @@ layers:
   - BACKSPACE
   - RIGHT SHIFT
   NUM:
-  - Sft+1
+  - F6
   - Sft+2
   - Sft+3
   - Sft+4
@@ -54,7 +54,7 @@ layers:
   - '['
   - ']'
   - '-'
-  - Sft+6
+  - TAB
   - Sft+7
   - Sft+8
   - Sft+9
