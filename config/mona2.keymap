@@ -114,10 +114,10 @@
 
         NUM {
             bindings = <
-&kp LS(NUMBER_1)  &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(NUMBER_4)  &kp LS(N5)                             &kp LEFT_PARENTHESIS  &kp RPAR       &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp MINUS
-&kp LS(NUMBER_6)  &kp LS(N7)        &kp LS(N8)        &kp LS(N9)        &kp LS(F10)                   &trans   &kp LEFT_BRACE        &kp RBRC       &kp ASTRK         &kp AMPS           &kp LS(NUMBER_1)
-&trans            &trans            &trans            &trans            &kp LS(NUMBER_2)  &kp N5      &trans   &kp COLON             &kp SEMICOLON  &kp HASH          &kp LS(MINUS)      &kp LS(QUESTION)
-&trans            &trans            &trans            &trans            &trans            &trans      &kp F11  &trans                                                                    &kp TILDE
+&kp F6   &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(NUMBER_4)  &kp LS(N5)                             &kp LEFT_PARENTHESIS  &kp RPAR       &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp MINUS
+&kp TAB  &kp LS(N7)        &kp LS(N8)        &kp LS(N9)        &kp LS(F10)                   &trans   &kp LEFT_BRACE        &kp RBRC       &kp ASTRK         &kp AMPS           &kp LS(NUMBER_1)
+&trans   &trans            &trans            &trans            &kp LS(NUMBER_2)  &kp N5      &trans   &kp COLON             &kp SEMICOLON  &kp HASH          &kp LS(MINUS)      &kp LS(QUESTION)
+&trans   &trans            &trans            &trans            &trans            &trans      &kp F11  &trans                                                                    &kp TILDE
             >;
 
             sensor-bindings = <&scroll_up_down>;
