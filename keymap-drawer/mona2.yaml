@@ -13,7 +13,7 @@ layers:
   - P
   - A
   - S
-  - {t: D, h: DEL}
+  - D
   - F
   - G
   - {t: H, h: PAGE UP}
@@ -231,7 +231,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: BASE, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
