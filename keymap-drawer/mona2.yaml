@@ -139,7 +139,7 @@ layers:
   - {t: ▽, type: trans}
   - '&mkp MB1'
   - '&mkp MB3'
-  - '&mkp MB2'
+  - '-'
   - TAB
   - {t: ▽, type: trans}
   - DEL
@@ -150,6 +150,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - Sft+1
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -161,8 +162,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Sft+?
   - '&mkp MB1'
   - '&mkp MB1'
   - '&mkp MB2'
@@ -171,7 +171,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '~'
   BT:
   - '&bootloader'
   - {t: ▽, type: trans}
@@ -254,7 +254,7 @@ layers:
   - '&mkp RCLK'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - NUM
+  - MOUSE
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - RSHIFT
