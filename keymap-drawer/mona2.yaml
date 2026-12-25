@@ -27,7 +27,7 @@ layers:
   - C
   - V
   - B
-  - BT
+  - Layer4
   - {t: N, h: PAGE DOWN}
   - N
   - M
@@ -37,13 +37,13 @@ layers:
   - '&mkp LCLK'
   - LCTRL
   - LEFT ALT
-  - MOUSE
-  - SYM
-  - NUM
+  - Layer3
+  - Layer2
+  - レイヤー１
   - SPACE
   - BACKSPACE
   - RIGHT SHIFT
-  NUM:
+  レイヤー１:
   - F6
   - Sft+2
   - Sft+3
@@ -86,7 +86,7 @@ layers:
   - F11
   - {t: ▽, type: trans}
   - '~'
-  SYM:
+  Layer2:
   - F6
   - LEFT GUI
   - {t: ▽, type: trans}
@@ -129,7 +129,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - /
-  MOUSE:
+  Layer3:
   - F6
   - LEFT GUI
   - {t: ▽, type: trans}
@@ -172,7 +172,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '~'
-  BT:
+  Layer4:
   - '&bootloader'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -200,7 +200,7 @@ layers:
   - TAB
   - Alt+Ctl+DEL
   - {type: held}
-  - {t: SCROLL, h: toggle}
+  - {t: Layer5, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -215,7 +215,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  SCROLL:
+  Layer5:
   - Q
   - W
   - E
@@ -321,4 +321,4 @@ combos:
 - p: [19, 20]
   k: ENTER
 - p: [11, 12]
-  k: SCROLL
+  k: Layer5
