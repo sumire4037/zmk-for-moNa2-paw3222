@@ -1,6 +1,6 @@
 layout: {zmk_keyboard: mona2}
 layers:
-  BASE:
+  Layer0:
   - {t: Q, h: ESCAPE}
   - W
   - E
@@ -39,11 +39,11 @@ layers:
   - LEFT ALT
   - Layer3
   - Layer2
-  - レイヤー１
+  - Layer1
   - SPACE
   - BACKSPACE
   - RIGHT SHIFT
-  レイヤー１:
+  Layer1:
   - F6
   - Sft+2
   - Sft+3
@@ -242,7 +242,7 @@ layers:
   - C
   - V
   - B
-  - {t: BASE, h: toggle}
+  - {t: Layer0, h: toggle}
   - ''
   - N
   - M
