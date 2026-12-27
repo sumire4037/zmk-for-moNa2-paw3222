@@ -242,7 +242,7 @@ layers:
   - C
   - V
   - B
-  - {t: Layer0, h: toggle}
+  - '6'
   - ''
   - N
   - M
@@ -285,8 +285,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: Layer0, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -297,7 +297,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {type: held alternate}
   - SPACE
   - BACKSPACE
   - Sft+/
